@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="media/brainbot.mp4"><img src="media/brainbot-preview.gif" width="100%" alt="BrainBot video: the BrainBot team setting off to work"></a><br>
+  <sub><a href="media/brainbot.mp4">▶ Watch the video with sound</a></sub>
+</p>
+
+<p align="center">
   <img src="images/brainbot-1.jpg" width="32%" alt="Your whole AI team, in your pocket">
   <img src="images/brainbot-2.jpg" width="32%" alt="Hand off the whole week to the Chief of Staff">
   <img src="images/brainbot-3.jpg" width="32%" alt="Marketing bot: campaigns written in seconds">
