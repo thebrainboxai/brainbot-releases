@@ -28,7 +28,7 @@ The buttons on **https://www.thebrainbox.ai/brainbot** always fetch the latest v
 |---|---|
 | Mac (Apple M chip) | [`BrainBot-mac-arm64.dmg`](https://github.com/thebrainboxai/brainbot-releases/releases/latest/download/BrainBot-mac-arm64.dmg) |
 | Mac (Intel) | `BrainBot-mac-x64.dmg` (coming soon) |
-| Windows | `BrainBot-windows-setup.exe` (coming soon) |
+| Windows | [`BrainBot-windows-setup.exe`](https://github.com/thebrainboxai/brainbot-releases/releases/latest/download/BrainBot-windows-setup.exe) |
 | Linux | `BrainBot-linux.AppImage` (coming soon) |
 
 This repository holds installers only. Every installer is signed; the Mac installers are also notarized by Apple.
